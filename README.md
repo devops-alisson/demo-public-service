@@ -1,2 +1,6 @@
 # demo-public-service
-Demo public microservice — template remoto v1.0.0
+
+Service scaffolded by **repo-operator**.
+
+- Provider: GitHub
+- Template: microservice
